@@ -4,7 +4,6 @@ import os
 
 load_dotenv()
 
-
 class ConectaPostgre:
 
     """ Classe com funções de conexão com o Postgre database """
@@ -18,7 +17,7 @@ class ConectaPostgre:
             host = os.getenv("HOST")
             db = os.getenv("DATABASE")
             port = os.getenv("PORT")
-            user = os.getenv("USER")
+            user = os.getenv("DB_USER")
 
             self.conecta = connect(
                 host=host,
