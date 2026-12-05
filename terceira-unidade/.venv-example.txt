@@ -1,5 +1,12 @@
-DB_PASSWORD= password_database 
-HOST= host_server
-DATABASE= database_name
-PORT= port_server
-USER= user_name
+# PostgreSQL (Amazon RDS ou local)
+HOST=seu-endpoint.rds.amazonaws.com
+PORT=5432
+DATABASE=postgres
+DB_USER=seu_usuario_postgres
+DB_PASSWORD="sua_senha_postgres"
+
+# MongoDB (EC2 ou MongoDB Atlas)
+# Exemplo EC2:   mongodb://usuario:senha@ip-publico-ec2:27017/?authSource=admin
+# Exemplo Atlas: mongodb+srv://usuario:senha@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
+MONGO_URI="mongodb://usuario:senha@localhost:27017/?authSource=admin"
+MONGO_DATABASE=Universidade
