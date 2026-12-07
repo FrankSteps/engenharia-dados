@@ -1,9 +1,10 @@
 from tkinter import *
 from PIL import ImageTk, Image
-import logic
+import src.logic as logic
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
+ASSETS_DIR = BASE_DIR / "assets" / "images"
 
 
 class mainInterface:
@@ -17,7 +18,7 @@ class mainInterface:
         self.root.configure(bg='#1A1A1A')
 
         # Imagem da logo
-        self.logo = Image.open(BASE_DIR / "images" / "Image.png")
+        self.logo = Image.open(ASSETS_DIR / "Image.png")
         self.logo = ImageTk.PhotoImage(self.logo.resize((300, 65)))
 
         self.root.columnconfigure(1, weight=1)
@@ -30,7 +31,7 @@ class mainInterface:
 
         self.mainFrame = Frame(self.root, width=900, height=680)
         self.mainFrame.grid(column=1, row=1)
-        self.mainFrame.pack_propagate(False)
+        self.mainFrame.grid_propagate(False)
 
         self.bottomFrame = Frame(self.root, width=300, height=120)
         self.bottomFrame.grid(column=1, row=2)
@@ -102,13 +103,16 @@ class PostgreInterface:
         self.window.bind("<Button-1>", self._desfocar_busca, add="+")
 
         ### Imagens ###
-        self.addIMG = Image.open(BASE_DIR / "images" / "plus.png")
+        self.addIMG = Image.open(ASSETS_DIR / "plus.png")
         self.addIMG = ImageTk.PhotoImage(self.addIMG.resize((30, 30)))
-        self.delIMG = Image.open(BASE_DIR / "images" / "delete.png")
+
+        self.delIMG = Image.open(ASSETS_DIR / "delete.png")
         self.delIMG = ImageTk.PhotoImage(self.delIMG.resize((30, 30)))
-        self.editIMG = Image.open(BASE_DIR / "images" / "edit.png")
+
+        self.editIMG = Image.open(ASSETS_DIR / "edit.png")
         self.editIMG = ImageTk.PhotoImage(self.editIMG.resize((30, 30)))
-        self.consultIMG = Image.open(BASE_DIR / "images" / "file.png")
+
+        self.consultIMG = Image.open(ASSETS_DIR / "file.png")
         self.consultIMG = ImageTk.PhotoImage(self.consultIMG.resize((30, 30)))
 
         self.window.columnconfigure(0, weight=1)
@@ -1244,4 +1248,5 @@ class NoSQLinterface:
             widget.destroy()
 
 
-telaMain = mainInterface(PostgreInterface, NoSQLinterface)
+if __name__ == "__main__":
+    mainInterface(PostgreInterface, NoSQLinterface)

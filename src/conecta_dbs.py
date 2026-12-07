@@ -26,8 +26,9 @@ class ConectaPostgre:
                 password=pwd,
                 database=db,
                 port=port,
-                user=user
-                )
+                user=user,
+                sslmode="require"
+            )
         
         except Error as e:
             print(f"Erro ao reconhecer o banco de dados {e}")

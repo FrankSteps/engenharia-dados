@@ -1,7 +1,6 @@
 from datetime import datetime
 from bson import ObjectId
-from conecta_dbs import ConectaPostgre as CP, ConectaMongo as CM
-
+from src.conecta_dbs import ConectaPostgre as CP, ConectaMongo as CM
 
 class SQL:
     """Classe que contém todas as funcionalidades para a manipulação de banco de dados Postgre"""
