@@ -2,8 +2,8 @@ import json
 import psycopg2
 from pymongo import MongoClient
 
-MONGO_URI = "mongodb+srv://julianorico55_db_user:l6GIZiNTRdkaj7Ex@cluster0.lgtm9k5.mongodb.net/"
-PG_DSN = "host=pg-best-rds.chmueuzikpgl.us-east-1.rds.amazonaws.com port=5432 dbname=trabalho_final user=postgres password=AniXmWKEvwu9k8mKVaHg"
+MONGO_URI = "mongodb+srv://<user_name>:<password>@clustern.xxxx.mongodb.net/"
+PG_DSN =... port=... dbname=... user=... password=...
 
 COLECOES = [
     "departamento", "semestre", "disciplina",
