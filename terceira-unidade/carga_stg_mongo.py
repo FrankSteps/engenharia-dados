@@ -3,7 +3,7 @@ import psycopg2
 from pymongo import MongoClient
 
 MONGO_URI = "mongodb+srv://<user_name>:<password>@clustern.xxxx.mongodb.net/"
-PG_DSN =... port=... dbname=... user=... password=...
+PG_DSN = "host=localhost port=5432 dbname=universidade user=postgres password=postgres"
 
 COLECOES = [
     "departamento", "semestre", "disciplina",
