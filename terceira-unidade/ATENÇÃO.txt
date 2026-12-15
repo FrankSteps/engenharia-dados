@@ -1,4 +1,3 @@
-Para que os dados manipulados na aplicação da parte 2 apareçam no data WAREHOUSE, é preciso rodar o script carga_stg_mongo.py primeiro antes de rodar o workflow 
-no apacheHOP
+Para que os dados do MongoDB apareçam no data WAREHOUSE, é preciso rodar o script carga_stg_mongo.py para que os dados sejam enviados ao stage primeiro antes de rodar o workflow no ApacheHOP.
 
 OBS: Substitua as credenciais nos campos MONGO_URI e PG_DSN
